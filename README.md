@@ -22,5 +22,5 @@ pip install -v -e . --no-deps
 cd ..
 git clone https://github.com/open-mmlab/mmaction2.git
 cd mmaction2
-pip install -v -e .
+pip install -v -e . --no-deps
 ```
