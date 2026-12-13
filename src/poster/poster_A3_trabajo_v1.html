@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Póster · Trabajo 10 · Sentarse y levantarse con esqueletos corporales</title>
 <link rel="preconnect" href="https://fonts.googleapis.com/">
-<link href="poster_A3_trabajo_v1_files/css2_ytHh.css" rel="stylesheet">
+<link href="poster_A3_trabajo_v1_files/css2_ytHh_QJ3q.css" rel="stylesheet">
 <style>
 /* ============ CÓMO EDITAR ============
    1) Botón "Modo edición" (barra superior): puedes escribir sobre cualquier texto.
@@ -143,7 +143,7 @@ footer h2{font-size:13pt;margin-bottom:1.5mm}
 </div>
 <input type="file" id="picker" accept="image/*" hidden="">
 
-<div id="stage"><div id="wrap" style="zoom: 0.800534;">
+<div id="stage"><div id="wrap" style="zoom: 0.982191;">
 <div id="poster">
 
 <header>
@@ -202,12 +202,14 @@ ha comprobado su rendimiento con personas mayores ni con cámara lateral.</p>
   <section>
     <h2 contenteditable="true">Gestión de errores e incertidumbre</h2>
     <div class="sem">
-      <div class="g" contenteditable="true"><b>Fiable</b>Muestra la medida</div>
-      <div class="y" contenteditable="true"><b>Dudosa</b>Muestra con aviso</div>
-      <div class="r" contenteditable="true"><b>No fiable</b>Pide recolocarse</div>
+      <div class="g" contenteditable="true"><b>Confident</b>Muestra la medida</div>
+      <div class="y" contenteditable="true"><b>Uncertain</b>Muestra con aviso</div>
+      <div class="r" contenteditable="true"><b>Not confident</b>Pide recolocarse</div>
     </div>
     <ul>
-      <li contenteditable="true">Puntos con confianza &lt; 0,3 se excluyen; sin persona detectada no se inventa puntuación. Umbrales del semáforo: <span class="todo">[definir]</span></li>
+      <li contenteditable="true">Puntos con confianza &lt; 0,3 se 
+excluyen; sin persona detectada no se inventa puntuación. Umbrales del 
+semáforo: [100, 66] -- (66, 33] - (33, 0]</li>
       <li contenteditable="true">Suavizado de 5 fotogramas y 0,5 s mínimo entre cambios, contra falsos conteos.</li>
       <li contenteditable="true"><b>Limitaciones:</b> ángulos 2D según la cámara; umbrales sin validar con profesionales.</li>
     </ul>
@@ -460,4 +462,42 @@ if(document.fonts) document.fonts.ready.then(check);
 </script>
 
 
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
 </body></html>
