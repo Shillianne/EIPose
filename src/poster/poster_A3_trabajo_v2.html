@@ -267,7 +267,7 @@ semáforo: [100, 66] -- (66, 33] - (33, 0]</li>
       </div>
       <div class="kpi">
         <div contenteditable="true"><b>5</b>repeticiones</div>
-        <div contenteditable="true"><b>6,8 s</b>periodo medio</div>
+        <div contenteditable="true"><b>6,48 s</b>periodo medio</div>
         <div contenteditable="true"><b>3/3</b>puntos fiables</div>
       </div>
       <div class="msg" contenteditable="true">Si la fiabilidad baja: «No te veo bien. Colócate de lado, con las piernas a la vista».</div>
@@ -296,7 +296,7 @@ frente a una referencia, así que los resultados son orientativos.</p>
         <div class="kpis">
           <div class="kpi2"><b id="kN">5</b><small contenteditable="true">inicios de «sentarse»</small></div>
           <div class="kpi2"><b id="kM">6,48</b><small contenteditable="true">s de periodo medio</small></div>
-          <div class="kpi2"><div class="ringsm" id="kRing" style="background: conic-gradient(var(--good) 0 43.3%,#d9e2e6 0);"><i></i></div><div><b id="kQ">43,3</b><small contenteditable="true">calidad /100</small></div></div>
+          <div class="kpi2"><div class="ringsm" id="kRing" style="background: conic-gradient(var(--good) 0 39.7%,#d9e2e6 0);"><i></i></div><div><b id="kQ">39,7</b><small contenteditable="true">calidad /100</small></div></div>
         </div>
         <svg class="chart" id="chart" viewBox="0 0 220 74" aria-label="Periodo entre repeticiones"><line x1="14" y1="58" x2="216" y2="58" stroke="#9fb0b8"></line><rect x="25.67" y="44.81" width="26" height="13.19" rx="2" fill="#2563b8"></rect><text x="38.67" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Barlow,Arial">3,15</text><text x="38.67" y="67" text-anchor="middle" font-size="8" fill="#4a5b65" font-family="Barlow,Arial">Periodo 1</text><rect x="63.33" y="33.81" width="26" height="24.19" rx="2" fill="#2563b8"></rect><text x="76.33" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Barlow,Arial">5,79</text><text x="76.33" y="67" text-anchor="middle" font-size="8" fill="#4a5b65" font-family="Barlow,Arial">Periodo 2</text><rect x="101.00" y="27.56" width="26" height="30.44" rx="2" fill="#2563b8"></rect><text x="114.00" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Barlow,Arial">7,28</text><text x="114.00" y="67" text-anchor="middle" font-size="8" fill="#4a5b65" font-family="Barlow,Arial">Periodo 3</text><rect x="138.67" y="28.02" width="26" height="29.98" rx="2" fill="#2563b8"></rect><text x="151.67" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Barlow,Arial">7,17</text><text x="151.67" y="67" text-anchor="middle" font-size="8" fill="#4a5b65" font-family="Barlow,Arial">Periodo 4</text><rect x="176.33" y="20.34" width="26" height="37.66" rx="2" fill="#2563b8"></rect><text x="189.33" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Barlow,Arial">9,00</text><text x="189.33" y="67" text-anchor="middle" font-size="8" fill="#4a5b65" font-family="Barlow,Arial">Periodo 5</text><line x1="14" y1="30.91" x2="216" y2="30.91" stroke="#f08a24" stroke-width="1.6" stroke-dasharray="4 3"></line><text x="216" y="10" text-anchor="end" font-size="8.5" font-weight="700" fill="#c26a0a" font-family="Barlow,Arial">- - media 6,48 s</text><text x="2" y="10" font-size="8.5" fill="#4a5b65" font-family="Barlow,Arial">Tiempo entre repeticiones (s)</text></svg>
       </div>
@@ -356,7 +356,7 @@ const SEG=[["n","s"],["s","h"],["s","e"],["e","w"],["h","k"],["k","a"]];
 
 /* ---------- DATOS DE LA SESIÓN (edita aquí y se actualizan KPIs y gráfico) ---------- */
 const PERIODS=[3.1534411907196045,5.785246849060059,7.279170036315918,7.168585777282715,9.00453495979309];   // segundos entre inicios de "sentarse"
-const QUALITY=43.3;                     // calidad media de postura (0-100)
+const QUALITY=39.7;                     // calidad media de postura (0-100)
 (function(){
   const f=(v,d=2)=>v.toFixed(d).replace('.',',');
   const mean=PERIODS.reduce((a,b)=>a+b,0)/PERIODS.length;
